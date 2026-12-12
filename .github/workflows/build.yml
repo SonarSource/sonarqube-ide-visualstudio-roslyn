@@ -23,7 +23,7 @@ jobs:
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
       - uses: SonarSource/mise-action-wrapper@de7d81e8857e26f7070351ca6fea2fa0346e4f51 # 2.2.1
         with:
-          version: 2026.5.1
+          version: 2026.12.5
       - uses: SonarSource/ci-github-actions/build-maven@17f30ff8fb318932377ac14a97e728f57300b12d # 1.8.11
         with:
           deploy-pull-request: true
@@ -46,7 +46,7 @@ jobs:
         with:
           persist_github_token: true
           cache_save: false
-          version: 2026.5.1
+          version: 2026.12.5
       - uses: SonarSource/ci-github-actions/promote@17f30ff8fb318932377ac14a97e728f57300b12d # 1.8.11
         with:
           promote-pull-request: true
