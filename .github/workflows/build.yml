@@ -20,11 +20,11 @@ jobs:
       id-token: write
       contents: write
     steps:
-      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - uses: SonarSource/mise-action-wrapper@e956145fd7f0f6b8963b36f0c0946f2cbe066f5f # 2.3.0
         with:
           version: 2026.5.1
-      - uses: SonarSource/ci-github-actions/build-maven@17f30ff8fb318932377ac14a97e728f57300b12d # 1.8.11
+      - uses: SonarSource/ci-github-actions/build-maven@252f26b1b23aaeed8bb9b74256a72c3c14ffb7c6 # 2.12.0
         with:
           deploy-pull-request: true
           artifactory-reader-role: private-reader
@@ -41,12 +41,12 @@ jobs:
       id-token: write
       contents: write
     steps:
-      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - uses: step-security/mise-action@1ea2c048e3d69e11e4febe8f344b9f2ee81da07a # v5.6.0
         with:
           persist_github_token: true
           cache_save: false
           version: 2026.5.1
-      - uses: SonarSource/ci-github-actions/promote@17f30ff8fb318932377ac14a97e728f57300b12d # 1.8.11
+      - uses: SonarSource/ci-github-actions/promote@252f26b1b23aaeed8bb9b74256a72c3c14ffb7c6 # 2.12.0
         with:
           promote-pull-request: true
