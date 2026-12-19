@@ -24,7 +24,7 @@ jobs:
       - uses: SonarSource/mise-action-wrapper@e956145fd7f0f6b8963b36f0c0946f2cbe066f5f # 2.3.0
         with:
           version: 2026.5.1
-      - uses: SonarSource/ci-github-actions/build-maven@252f26b1b23aaeed8bb9b74256a72c3c14ffb7c6 # 2.12.0
+      - uses: SonarSource/ci-github-actions/build-maven@676a3fc01aa9e81dfb7714a3e67c6b9d49f8dd29 # 2.12.1
         with:
           deploy-pull-request: true
           artifactory-reader-role: private-reader
@@ -47,6 +47,6 @@ jobs:
           persist_github_token: true
           cache_save: false
           version: 2026.5.1
-      - uses: SonarSource/ci-github-actions/promote@252f26b1b23aaeed8bb9b74256a72c3c14ffb7c6 # 2.12.0
+      - uses: SonarSource/ci-github-actions/promote@676a3fc01aa9e81dfb7714a3e67c6b9d49f8dd29 # 2.12.1
         with:
           promote-pull-request: true
